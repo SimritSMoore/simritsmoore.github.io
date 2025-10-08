@@ -3,13 +3,10 @@ layout: post
 title: Autonomous Fire-Fighting Robot
 description:  This group project was my Capstone project for my Masters. It involved designing and creating a robot that detected fire and autonomously navigated towards it. The robot then used a trigger and aiming mechanism to extinguish the fire.
 skills: 
-  - Structural analysis
-  - Aerodynamic design
-  - Propulsion system integration
-  - Control Algorithem 
-  - Welding
-  - Metal forming
-  - Thermal simulation
+  - CAD (Autodesk Fusion 360)
+  - Design
+  - Testing
+  - Teamwork and managing a team
 
 main-image: /project2.jpg
 ---
