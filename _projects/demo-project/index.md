@@ -1,8 +1,7 @@
 ---
 layout: post
-title: Super Heavy Booster Catch (Demo Only)
-description:  (I have never been employed by / affiliated with SpaceX. This is for demo use only) 
-    Developing the Super Heavy booster catch project involves designing a robust launch tower with "chopstick" arms, advanced control systems for precise booster alignment, and integrating sophisticated software for real-time trajectory adjustments and structural engineering to handle immense forces.
+title: Autonomous Fire-Fighting Robot
+description:  This group project was my Capstone project for my Masters. It involved designing and creating a robot that detected fire and autonomously navigated towards it. The robot then used a trigger and aiming mechanism to extinguish the fire.
 skills: 
   - Structural analysis
   - Aerodynamic design
@@ -16,11 +15,11 @@ main-image: /project2.jpg
 ---
 
 ---
-# Header 1 
-Used for the title (already generated automatically at the top)
-## Header 2  
-Use this for the header of each section
-### Header 3 
+##  What I did 
+- Design: Worked on the movement system, including wheels, drivetrain, and chassis.
+- CAD: Created the CAD models for the movement system and chassis integration.
+- Team Lead: Led the team and was responsible for managing project milestones and external engagement with the London Fire Brigade.
+## Results and Media 
 Use this to have subsection if needed
 
 
@@ -48,7 +47,10 @@ The width of the video below. Regardless of initial width, all the videos is res
 
 <br>
 
-## Adding a hozontal line
+## Summary
+- A fully functional autonomous fire-fighting robot was successfully created.
+- I developed skills in CAD, design, testing, and leadership skills.
+- Future work could include making the robot fully fireproof, adding stair-climbing capabilities, as well as testing the robot at the Fire Capita's facilities.
 ---
 
 ## Starting a new line
