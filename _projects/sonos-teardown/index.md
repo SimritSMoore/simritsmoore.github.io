@@ -18,12 +18,13 @@ main-image: /project2.jpg
 - CAE: Created CAD models for the designs, and conducted FEA to assess its performance before proceeding with manufacturing.
 - Experimentation: Tested the rig and harvesters in a wind tunnel and analysed the results.
 ## Results and Media 
-Brief description of project (how the harvester works and what its made of, i.e. explain transverse galloping and bluff bodies etc). Below are the images of the 1 DOF and 2 DOF setup respectively:
+Brief description of project (how the harvester works and what its made of, i.e. explain transverse galloping and bluff bodies etc). This field of research is fluid induced oscillations which is when the fluid stream acts on a body and causes oscillations which induces strain in the mechanical structure. This strain can be used to harvest energy by adding a piezoelectric sheet to the structure. This project focussed on a type of oscillation known as tranverse galloping which was achieved with a thin aluminium cantilever beam and square bluff bodies. The wind hits the bluff bodies and causes transverse oscillations. the Below are the images of the 1 DOF and 2 DOF setup respectively:
 (Pic of 1 DOF harvester here)
 (Pic of 2 DOF harvester here)
 Both harvesters were tested in a wind tunnel over a range of velocities and 3 different resistors to see how the performance of both vary with the conditions. The key findings were:
 - The 2 DOF system harvested significantly more energy than the 1 DOF harvester.
-- This could be down to multiple reasons such as the longer beam resulting in greater mechanical strain in the piezo or the presence of 2nd mode of transverse oscillation increasing strain as well.
+- This could be down to multiple reasons such as the longer beam resulting in greater mechanical strain in the piezo.
+- There was also the presence of 2nd mode of transverse oscillation found in the results which would have increased strain as well which increases energy harvested.
 
 The full dissertation report can be found here.
 

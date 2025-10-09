@@ -17,15 +17,15 @@ main-image: /project2.jpg
 - CAD: Created the CAD models for the movement system and chassis integration.
 - Team Lead: Led the team and was responsible for managing project milestones and external engagement with the London Fire Brigade.
 ## Results and Media 
-Brief description of the features of the robot. Below are the images of the CAD model and the final prototype respectively:
+The robot's two main functions, autonomous movement and extinguishing are controlled by the Raspberry Pi. The movement system consists of a 6 wheel chassis design which makes use of motors and skid steering to navigate. The navigation is achieved by using a LiDAR sensor which can scan the environment and then use a pathfinding algorithm. The robot detects the fire with a stereo depth camera and a thermal camera pinpointing exactly where the fire is. The aiming mechanism then receives these coordinates and uses servo motors to aim the extinguisher pipe in the right direction. Once the pipe is correctly aligned, the trigger mechanism is activated which utilises a linear actuator to release the powder and extinguish the fire. Below are the images of the final CAD model and the final prototype respectively:
 (Cad model pic here)
 (Final Prototype pic here)
 This video is an animation of how all the components of the robot come together which I produced using Autodesk Fusion 360 and editing software:
 (Animation video here, put it together in one video)
-The robot worked successfully. The videos below show the robot in action:
+The robot was able to autonomously navigate using skid steering as well as identify and extinguish a fire. The videos below show the robot in action:
 (Video of autonomous navigation)
 (Video of putting out fire)
-Some concluding points about robot and say future work could include testing at the fire capita.
+
 
 
 ## Embedding images 
