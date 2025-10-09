@@ -17,7 +17,15 @@ main-image: /project2.jpg
 - CAD: Created the CAD models for the movement system and chassis integration.
 - Team Lead: Led the team and was responsible for managing project milestones and external engagement with the London Fire Brigade.
 ## Results and Media 
-Use this to have subsection if needed
+Brief description of the features of the robot. Below are the images of the CAD model and the final prototype respectively:
+(Cad model pic here)
+(Final Prototype pic here)
+This video is an animation of how all the components of the robot come together which I produced using Autodesk Fusion 360 and editing software:
+(Animation video here, put it together in one video)
+The robot worked successfully. The videos below show the robot in action:
+(Video of autonomous navigation)
+(Video of putting out fire)
+Some concluding points about robot and say future work could include testing at the fire capita.
 
 
 ## Embedding images 
