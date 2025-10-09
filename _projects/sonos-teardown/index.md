@@ -26,6 +26,10 @@ Both harvesters were tested in a wind tunnel over a range of velocities and 3 di
 - This could be down to multiple reasons such as the longer beam resulting in greater mechanical strain in the piezo.
 - There was also the presence of 2nd mode of transverse oscillation found in the results which would have increased strain as well which increases energy harvested.
 
+Below are the videos of the 2 harvesters in action:
+
+
+
 The full dissertation report can be found here.
 
 ## Embedding images 
