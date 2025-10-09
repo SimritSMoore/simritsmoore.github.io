@@ -1,0 +1,32 @@
+{% assign video_paths = include.videos | split: ", " %}
+{% assign gallery_height = include.height | default: "400" %}
+{% assign controls_attr = include.controls | default: "true" %}
+{% assign autoplay_attr = include.autoplay | default: "false" %}
+
+<div class="video-gallery" style="--gallery-height: {{ gallery_height }}px;">
+  {% for video_path in video_paths %}
+      {% assign video_name = video_path | strip %}
+      {% if video_name contains 'http://' or video_name contains 'https://' %}
+          <video
+              src="{{ video_name }}"
+              style="height: {{ gallery_height }}px;"
+              {% if controls_attr == 'true' %}controls{% endif %}
+              {% if autoplay_attr == 'true' %}autoplay muted playsinline loop{% endif %}
+              preload="metadata"
+          >
+              Your browser does not support the video tag.
+          </video>
+      {% else %}
+          {% assign page_url_without_index = page.url | remove: 'index' | remove: '.html' %}
+          <video
+              src="{{ page_url_without_index }}{{ video_name }}"
+              style="height: {{ gallery_height }}px;"
+              {% if controls_attr == 'true' %}controls{% endif %}
+              {% if autoplay_attr == 'true' %}autoplay muted playsinline loop{% endif %}
+              preload="metadata"
+          >
+              Your browser does not support the video tag.
+          </video>
+      {% endif %}
+  {% endfor %}
+</div>
