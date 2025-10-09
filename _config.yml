@@ -13,11 +13,9 @@ title: Simrit Moore's Portfolio # This is what shows up in the tab of the browse
 
 # Hero Section
 name: Simrit Singh Moore
-headline: headline message
+headline:
 description: >- # dont remove this line. this will ignore all new lines until the next section
-  Write an awesome intro and discuss your highlights and qualification. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+  I recently graduated from University College London with an MEng in Mechanical Engineering and have hands-on experience in mechanical design, CAD, FEA and prototype testing from my Capstone and dissertation projects. I’m passionate about a variety of fields such as robotics and vehicle systems and excited to apply my design, simulation and project-management skills to real-world engineering challenges.
 
 # Place your profile image in /assets/images/profile-image/folder and edit the file name
 profile_image: ./assets/images/profile-image/avatar.jpeg
