@@ -18,20 +18,20 @@ description: >- # dont remove this line. this will ignore all new lines until th
   I recently graduated from University College London with an MEng in Mechanical Engineering and have hands-on experience in mechanical design, CAD, FEA and prototype testing from my Capstone and dissertation projects. I’m passionate about a variety of fields such as robotics and vehicle systems and excited to apply my design, simulation and project-management skills to real-world engineering challenges.
 
 # Place your profile image in /assets/images/profile-image/folder and edit the file name
-profile_image: ./assets/images/profile-image/avatar.jpeg
+profile_image: ./assets/images/profile-image/LinkedIn Profile Image.jpeg
 
 
 # Link your resume
 # You can place your resume in assets/resume/{resume.pdf or add external link such as pdf saved in google drive 
-resume-url: https://drive.google.com/file/d/13Z3duVzh-gguPU5r03oJVEE6rV9rd3DS/view?usp=sharing # or /assets/resume/resume.pdf
+resume-url: /assets/resume/Simrit_Moore_CV.pdf # or /assets/resume/resume.pdf
 
 
 # Set up external links - this will show up as small icons next to your name.
 
 external-links:    # input only your own url slug. The icons with missing entries will not appear.
-  linkedin: test    # https://www.linkedin.com/in/{your url slug} 
-  github: leea12    # https://github.com/{your url slug} 
-  stackoverflow: test      # https://stackoverflow.com/users/{your url slug}
+  linkedin: simrit-moore-a1200632b/    # https://www.linkedin.com/in/{your url slug} 
+  github:    # https://github.com/{your url slug} 
+  stackoverflow:      # https://stackoverflow.com/users/{your url slug}
   medium:            # https://medium.com/@{your url slug} 
   x-twitter:   # https://x.com/{your url slug} 
   threads:            # https://threads.net/@{your url slug} 
@@ -43,17 +43,14 @@ external-links:    # input only your own url slug. The icons with missing entrie
 
 # Skills Section - Add the list of your Skills by categories/tools. The indentation for each level needs to be precise. 
 skills:
-  - category: 3D Modeling
+  - category: Computational
     tools:
-    - Onshape
-    - Solidworks
-    - Creo
-    - Fusion 360 (Autodesk)
-    - Blender (for complex shapes or animations)
-    - Siemens NX
-    - Inventor (Autodesk)
-    - CATIA (Dassault Systèmes)
-  - category: Prototyping
+    - Autodesk Fusion 360
+    - ANSYS (Static Structural, Fluent)
+    - MATLAB
+    - Simulink
+    - Abaqus
+  - category: General
     tools:
     - SLA
     - CNC
