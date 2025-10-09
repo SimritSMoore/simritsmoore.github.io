@@ -19,14 +19,13 @@ main-image: /project2.jpg
 ## Results and Media 
 The robot's two main functions, autonomous movement and extinguishing are controlled by the Raspberry Pi. The movement system consists of a 6 wheel chassis design which makes use of motors and skid steering to navigate. The navigation is achieved by using a LiDAR sensor which can scan the environment and then use a pathfinding algorithm. The robot detects the fire with a stereo depth camera and a thermal camera pinpointing exactly where the fire is. The aiming mechanism then receives these coordinates and uses servo motors to aim the extinguisher pipe in the right direction. Once the pipe is correctly aligned, the trigger mechanism is activated which utilises a linear actuator to release the powder and extinguish the fire. Below are the images of the final CAD model and the final prototype respectively:
 (Cad model pic here)
-(Final Prototype pic here)
 This video is an animation of how all the components of the robot come together which I produced using Autodesk Fusion 360 and editing software:
-(Animation video here, put it together in one video)
+{% include youtube-video.html id="WZ2uvfN_pgA" autoplay= "false"%}
 The robot was able to autonomously navigate using skid steering as well as identify and extinguish a fire. The videos below show the robot in action:
-(Video of autonomous navigation)
-(Video of putting out fire)
-
-
+Skid Steering:
+{% include youtube-video.html id="Bu_sRruSHeM" autoplay= "false"%}
+Extinguishing the fire:
+{% include youtube-video.html id="SeUXpkcN8DI" autoplay= "false"%}
 
 ## Embedding images 
 ### External images
@@ -42,7 +41,7 @@ place the images in project folder/images then update the file path.
 ## Embedding youtube video
 The second video has the autoplay on. copy and paste the 11-digit id found in the url link. <br>
 *Example* : https://www.youtube.com/watch?v={**MhVw-MHGv4s**}&ab_channel=engineerguy
-{% include youtube-video.html id="MhVw-MHGv4s" autoplay= "false"%}
+{% include youtube-video.html id="SeUXpkcN8DI" autoplay= "false"%}
 {% include youtube-video.html id="XGC31lmdS6s" autoplay = "true" %}
 
 you can also set up custom size by specifying the width (the aspect ratio has been set to 16/9). The default size is 560 pixels x 315 pixels.  
