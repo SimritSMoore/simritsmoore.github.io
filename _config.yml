@@ -18,7 +18,7 @@ description: >- # dont remove this line. this will ignore all new lines until th
   I recently graduated from University College London with an MEng in Mechanical Engineering and have hands-on experience in mechanical design, CAD, FEA and prototype testing from my Capstone and dissertation projects. I’m passionate about a variety of fields such as robotics and vehicle systems and excited to apply my design, simulation and project-management skills to real-world engineering challenges.
 
 # Place your profile image in /assets/images/profile-image/folder and edit the file name
-profile_image: ./assets/images/profile-image/LinkedIn Profile Image.jpeg
+profile_image: /assets/images/profile-image/LinkedIn Profile Image.jpeg
 
 
 # Link your resume

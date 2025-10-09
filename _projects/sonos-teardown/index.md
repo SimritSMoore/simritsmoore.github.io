@@ -14,9 +14,11 @@ main-image: /2 DOF Setup.jpg
 
 ---
 ##  What I did 
-- Design: Worked on a test rig and energy harvesters for both a 1 and 2 DOF system.
-- CAE: Created CAD models for the designs, and conducted FEA to assess its performance before proceeding with manufacturing.
-- Experimentation: Tested the rig and harvesters in a wind tunnel and analysed the results.
+Design: Worked on a test rig and energy harvesters for both a 1 and 2 DOF system.
+
+CAE: Created CAD models for the designs, and conducted FEA to assess its performance before proceeding with manufacturing.
+
+Experimentation: Tested the rig and harvesters in a wind tunnel and analysed the results.
 ## Results and Media 
 Brief description of project (how the harvester works and what its made of, i.e. explain transverse galloping and bluff bodies etc). This field of research is fluid induced oscillations which is when the fluid stream acts on a body and causes oscillations which induces strain in the mechanical structure. This strain can be used to harvest energy by adding a piezoelectric sheet to the structure. This project focussed on a type of oscillation known as tranverse galloping which was achieved with a thin aluminium cantilever beam and square bluff bodies. The wind hits the bluff bodies and causes transverse oscillations. Below are the images of the 1 DOF and 2 DOF setup respectively:
 {% include image-gallery.html images="1 DOF Setup.jpg" height="400" %} 
@@ -37,6 +39,7 @@ Below are the videos of the 2 harvesters in action:
 - Successfully tested the energy harvesters and found that the 2 DOF system has significant potential in improving the amount of energy harvested from fluid-induced oscillations.
 - I developed skills in design, CAD, FEA, testing, and data analysis whilst contributing to this field of research.
 - Future work could include experimenting over a larger range of velocities and a greater number of resistors.
+
 ---
 
 
