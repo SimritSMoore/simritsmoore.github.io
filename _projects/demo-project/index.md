@@ -30,9 +30,11 @@ Extinguishing the fire:
 {% include youtube-video.html id="SeUXpkcN8DI" autoplay= "false"%}
 
 ## Summary
-- A fully functional autonomous fire-fighting robot was successfully created.
-- I developed skills in CAD, design, testing, and leadership skills.
-- Future work could include making the robot fully fireproof, adding stair-climbing capabilities, as well as testing the robot at the Fire Capita's facilities.
+A fully functional autonomous fire-fighting robot was successfully created.
+
+I developed skills in CAD, design, testing, and leadership skills.
+
+Future work could include making the robot fully fireproof, adding stair-climbing capabilities, as well as testing the robot at the Fire Capita's facilities.
 
 ---
 

@@ -36,9 +36,11 @@ Below are the videos of the 2 harvesters in action:
 {% include video-gallery.html videos="2 DOF transverse galloping video.mp4" height="400" controls="true" autoplay="false" %}
 
 ## Summary
-- Successfully tested the energy harvesters and found that the 2 DOF system has significant potential in improving the amount of energy harvested from fluid-induced oscillations.
-- I developed skills in design, CAD, FEA, testing, and data analysis whilst contributing to this field of research.
-- Future work could include experimenting over a larger range of velocities and a greater number of resistors.
+Successfully tested the energy harvesters and found that the 2 DOF system has significant potential in improving the amount of energy harvested from fluid-induced oscillations.
+
+I developed skills in design, CAD, FEA, testing, and data analysis whilst contributing to this field of research.
+
+Future work could include experimenting over a larger range of velocities and a greater number of resistors.
 
 ---
 
