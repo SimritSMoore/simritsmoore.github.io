@@ -87,7 +87,8 @@
             
         </div>
         <div class="headshot">
-            <img src= {{site.profile_image}} alt="john doe headshot">       
+            {%- assign img_path = site.profile_image | default: '/assets/images/profile-image/avatar.jpeg' -%}
+            <img src="{{ img_path | relative_url }}" alt="{{ site.name }} headshot">       
         </div>
     </div>
     
